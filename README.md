@@ -4,7 +4,7 @@
 
 # ARON NIDEA
 
-### Information Technology Student | Web Developer
+### Information Technology Student
 
 *Code. Learn. Build. Improve.*
 
