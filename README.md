@@ -4,7 +4,7 @@
 
 # ARON NIDEA
 
-### BSIT Student
+### Information Technology Student | Web Developer
 
 *Code. Learn. Build. Improve.*
 
