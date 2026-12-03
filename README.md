@@ -4,7 +4,6 @@
 
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&amp;height=110&amp;text=ARON%20NIDEA&amp;fontSize=58&amp;fontColor=FFFFFF&amp;fontFamily=Segoe%20UI&amp;animation=twinkling&amp;stroke=7DD3FC&amp;strokeWidth=1" alt="ARON NIDEA - Animated Name">
-
 ### Information Technology Student
 
 *Code. Learn. Build. Improve.*
