@@ -4,7 +4,11 @@
 
 
 
-[![ARON NIDEA](https://readme-typing-svg.demolab.com/?font=Montserrat&weight=700&size=38&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&height=85&duration=3000&repeat=true&lines=ARON+NIDEA)](https://git.io/typing-svg)
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Montserrat&weight=800&size=48&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&height=100&duration=2500&repeat=true&lines=ARON+NIDEA" alt="ARON NIDEA">
+</div>
+
 
 
 ### Information Technology Student
