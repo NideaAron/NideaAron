@@ -3,7 +3,9 @@
 <img src="banner.gif" width="50%" alt="Animated Banner">
 
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&amp;height=110&amp;text=ARON%20NIDEA&amp;fontSize=58&amp;fontColor=FFFFFF&amp;fontFamily=Segoe%20UI&amp;animation=twinkling&amp;stroke=7DD3FC&amp;strokeWidth=1" alt="ARON NIDEA - Animated Name">
+
+[![ARON NIDEA](https://readme-typing-svg.demolab.com/?font=Montserrat&weight=700&size=38&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&height=85&duration=3000&repeat=true&lines=ARON+NIDEA)](https://git.io/typing-svg)
+
 
 ### Information Technology Student
 
