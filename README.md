@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="banner.gif" width="50%" alt="Animated Banner">
 
@@ -50,6 +50,31 @@ A Laravel-based community management system designed to help manage homeowners a
 **Technologies:** Laravel, PHP, PostgreSQL, HTML, CSS, JavaScript
 
 **[View Repository](https://github.com/AnthonyBaldoza/Makati-Home-Ville-Capstone)**
+
+---
+
+### 🏠 BoardingFinder — Local Boarding House Locator System
+
+**Project Overview:**
+
+A Laravel-based web application that helps users discover and compare boarding houses through location, budget, and property information.
+
+**Features:**
+- Browse and search boarding house listings
+- Filter properties by location, budget, and room type
+- View property details, photos, and amenities
+- Interactive map with available property coordinates
+- Administrator dashboard for managing listings and property photos
+
+**Technologies:** Laravel, PHP, SQLite, Blade, HTML, CSS, JavaScript, Leaflet, OpenStreetMap
+
+<p>
+  <a href="https://github.com/NideaAron/BoardingFinder">
+    <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  </a>
+</p>
+
+---
 
 ### 🎯 Valorant Training Aim
 
