@@ -121,7 +121,6 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
 
 <div align="center">
 
-### BUILDING TODAY. IMPROVING TOMORROW.
 
 *Thanks for visiting my profile!*
 
