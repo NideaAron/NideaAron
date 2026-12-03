@@ -4,10 +4,10 @@
 
 
 
-
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Montserrat&weight=800&size=48&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&height=100&duration=2500&repeat=true&lines=ARON+NIDEA" alt="ARON NIDEA">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=120&text=ARON%20NIDEA&fontSize=58&fontColor=7DD3FC&fontFamily=Montserrat&animation=twinkling&stroke=38BDF8&strokeWidth=1" width="100%" alt="ARON NIDEA Neon Glow">
 </div>
+
 
 
 
