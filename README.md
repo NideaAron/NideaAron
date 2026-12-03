@@ -3,10 +3,10 @@
 <img src="banner.gif" width="50%" alt="Animated Banner">
 
 
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=120&text=ARON%20NIDEA&fontSize=58&fontColor=7DD3FC&fontFamily=Montserrat&animation=twinkling&stroke=38BDF8&strokeWidth=1" width="100%" alt="ARON NIDEA Neon Glow">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=85&text=ARON%20NIDEA&fontSize=38&fontColor=7DD3FC&fontFamily=Montserrat&animation=twinkling&stroke=38BDF8&strokeWidth=1" width="100%" alt="ARON NIDEA Neon Glow">
 </div>
+
 
 
 
