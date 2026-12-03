@@ -98,14 +98,21 @@ Hello! I'm Aron, a Bachelor of Science in Information Technology student interes
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NideaAron&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NideaAron&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages">
-  <br>
-  <img src="https://streak-stats.demolab.com?user=NideaAron&theme=transparent&hide_border=true" alt="GitHub Contribution Streak">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NideaAron&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NideaAron&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages">
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=NideaAron&theme=transparent&hide_border=true" alt="GitHub Contribution Streak">
+
 </div>
+
 
 ---
 
